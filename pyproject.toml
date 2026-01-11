@@ -1,0 +1,18 @@
+[project]
+name = "torchvision-transform-simulator"
+version = "0.1.0"
+description = "Web application to visualize and test torchvision image transforms"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch==2.7.1",
+    "torchvision==0.22.1",
+    "torchaudio==2.7.1",
+    "numpy<2",
+    "gradio>=4.0",
+    "pillow>=10.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
